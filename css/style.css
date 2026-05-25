@@ -1,0 +1,202 @@
+body{
+    
+    font-family: Arial;
+}
+
+/* Header */
+header{
+    display: inline-flex;
+    align-items: center;
+}
+/* LOGO */
+.logo {
+   height: auto;
+   width: 50px;
+}
+.logonav{
+    display: inline-flex;
+}
+/*h6*/
+.h6{
+    font-size: 18px;
+    color: black;
+    font-family: arial;
+}
+
+/* Navbar */
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: white;
+}
+ /*Menu */
+.menu a{
+  text-decoration: none;
+  color: black;
+  margin: 0 23px;
+  font-size: 15px;
+  font-weight:100;
+}
+
+/*header BUTTON*/
+button {
+    padding: 10px 20px;
+    margin-right: auto;
+    color:white;
+    background-color: rgb(17, 129, 129);
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    cursor: pointer;
+
+}
+/*hero section*/
+.hero{
+    text-align: center;
+}
+.banner {
+     width: 100%;
+    height: 300px; 
+    object-fit: cover;
+    text-align: center;
+    display: block;
+    margin:auto;
+}
+/*hero section btn*/
+.hero btn{
+    background-color: aqua;
+}
+/* ===== IMPACT SECTION ===== */
+
+.impact-section{
+    background: linear-gradient(to right,#111,#2b2b2b,#111);
+    padding: 80px 40px;
+    text-align: center;
+}
+
+/* TOP BUTTON */
+
+.impact-btn{
+    background-color: rgba(20, 140, 140, 0.2);
+    color: #18b6ae;
+    border: 1px solid #118181;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.maincard{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 250px;
+    height: 200px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 25px;
+    padding: 30px;
+    position: relative;
+}
+
+/* circle */
+
+.circle{
+    width: 45px;
+    height: 45px;
+    background: rgba(20,140,140,0.4);
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* numbers */
+
+.card h2{
+    color: #18b6ae;
+    font-size: 60px;
+    margin-top: 30px;
+}
+
+/* text */
+
+.card p{
+    color: white;
+    font-size: 22px;
+}
+/* HEADING */
+
+.impact-section h1{
+    color: white;
+    font-size: 65px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.impact-section h1 span{
+    color: #118181;
+}
+
+/* PARAGRAPH */
+
+.impact-section p{
+    color: #cfcfcf;
+    font-size: 22px;
+    margin-bottom: 60px;
+}
+
+/* CODES    */
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* SINGLE CARD */
+
+.card{
+    width: 230px;
+    height: 190px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 25px;
+    padding: 30px;
+    text-align: left;
+    position: relative;
+}
+
+/* SMALL CIRCLE */
+
+.circle{
+    width: 40px;
+    height: 40px;
+    background-color: rgba(20, 140, 140, 0.3);
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+/* NUMBER */
+
+.card h2{
+    color: #18b6ae;
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+/* TEXT */
+
+.card p{
+    color: #d9d9d9;
+    font-size: 18px;
+    line-height: 30px;
+}
